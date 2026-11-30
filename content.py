@@ -643,6 +643,57 @@ GUIDES = [
             ("Les élastiques peuvent-ils soulager le mal de dos ?", "Ce guide vise le renforcement général, pas le soin. En cas de douleur, demande d'abord l'avis d'un médecin ou d'un kinésithérapeute."),
         ],
     },
+    {
+        "slug": "premiere-traction",
+        "short": "Réussir sa première traction",
+        "kicker": "S'entraîner",
+        "title": "Réussir sa première traction : le plan pas à pas",
+        "seo_title": "Première traction : le plan débutant",
+        "desc": "Suspension, descentes lentes, élastique d'assistance : les étapes simples pour arriver à ta première traction à la maison.",
+        "date": "2026-11-30", "minutes": 5,
+        "toc": ["Pourquoi c'est difficile au début", "Le matériel", "Les 4 étapes", "La séance type", "Les erreurs à éviter"],
+        "links": {"barre": "barre de traction porte sans perçage", "elast": "élastiques de résistance musculation lot"},
+        "body": """
+<p>La traction impressionne, et beaucoup de débutants pensent qu'elle n'est pas pour eux. En réalité, c'est un exercice qui s'apprend, étape par étape. Avec une barre sur une porte et un peu de patience, tu peux y arriver chez toi, sur 2 m².</p>
+<h2>Pourquoi c'est difficile au début</h2>
+<p>Pendant une traction, tu soulèves tout ton corps avec le dos et les bras. Au début, ces muscles, et surtout la poigne, n'ont pas l'habitude de ce travail. Rien d'anormal : il suffit de les préparer avec des exercices plus faciles, puis d'augmenter la difficulté petit à petit.</p>
+<h2>Le matériel</h2>
+<p>Il te faut une barre solide. Une barre qui se pose sur le cadre d'une porte, sans percer, ne prend aucune place au sol. Ajoute une chaise stable pour t'aider à monter, et des élastiques pour l'assistance.</p>
+<div class="buy"><div><strong>Barre de traction sans perçage</strong><span>Se pose sur un cadre de porte et s'enlève facilement.</span></div><a class="btn" href="{{barre}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<p>Pour bien la choisir et l'installer, lis <a href="barre-traction-sans-percer.html">notre guide de la barre de traction</a>.</p>
+<h2>Les 4 étapes</h2>
+<ol>
+<li><strong>La suspension</strong> : accroche-toi à la barre, bras tendus, pieds dans le vide ou juste posés sur la chaise. Tiens quelques secondes, puis un peu plus à chaque séance. Ça renforce la poigne et les épaules.</li>
+<li><strong>Les omoplates</strong> : suspendu, bras tendus, tire les épaules vers le bas sans plier les coudes, puis relâche doucement. Le mouvement est petit, c'est normal.</li>
+<li><strong>La descente lente</strong> : monte en haut de la barre avec l'aide de la chaise, menton au-dessus. Puis descends le plus lentement possible jusqu'aux bras tendus. C'est l'exercice clé.</li>
+<li><strong>La traction assistée</strong> : passe une grande bande élastique autour de la barre et place un pied ou un genou dedans. L'élastique t'aide dans la montée. Quand ça devient facile, prends un élastique plus fin.</li>
+</ol>
+<div class="buy"><div><strong>Lot d'élastiques de résistance</strong><span>Pour l'assistance, choisis de grandes bandes en boucle, avec plusieurs niveaux.</span></div><a class="btn" href="{{elast}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<h2>La séance type</h2>
+<p>Environ 15 minutes, deux à trois fois par semaine, avec un jour de repos entre deux séances. Repos d'une à deux minutes entre les séries.</p>
+<div class="tbl"><table>
+<tr><th>Exercice</th><th>Séries × répétitions</th></tr>
+<tr><td>Suspension</td><td>3 × le temps que tu tiens sans forcer</td></tr>
+<tr><td>Omoplates</td><td>2 × 6 à 8</td></tr>
+<tr><td>Descente lente</td><td>3 × 3 à 5</td></tr>
+<tr><td>Traction assistée</td><td>3 × 5 à 8</td></tr>
+</table></div>
+<p>Avance à ton rythme. Quand tes descentes deviennent longues et contrôlées et que l'élastique le plus fin te suffit, tente une traction sans aide, bien reposé, en début de séance. Commence toujours par 5 minutes d'échauffement : rotations des épaules et des poignets, quelques mouvements légers.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Se balancer</strong> : garde les jambes calmes et le ventre gainé.</li>
+<li><strong>Se laisser tomber</strong> : la descente doit toujours rester contrôlée.</li>
+<li><strong>Vouloir aller trop vite</strong> : mieux vaut peu de répétitions bien faites que beaucoup de mauvaises.</li>
+<li><strong>Oublier de vérifier la barre</strong> : contrôle sa tenue avant chaque séance, et teste-la d'abord pieds au sol.</li>
+</ul>
+<p>Ces conseils sont généraux. En cas de douleur aux épaules, aux coudes ou au dos, de blessure ou de problème de santé, demande l'avis d'un médecin ou d'un kinésithérapeute avant de commencer.</p>
+""",
+        "faq": [
+            ("Combien de temps faut-il pour réussir sa première traction ?", "Ça dépend de chacun : de ton point de départ, de ta régularité et de ta récupération. L'important est de progresser un peu à chaque séance, sans te comparer."),
+            ("Faut-il une barre de traction pour s'entraîner ?", "Oui, pour les suspensions, les descentes lentes et les tractions assistées. Une barre qui se pose sur un cadre de porte, sans percer, suffit pour débuter."),
+            ("Quel élastique choisir pour les tractions assistées ?", "Une grande bande en boucle, assez longue pour passer autour de la barre et sous le pied ou le genou. Un lot de plusieurs résistances permet de réduire l'aide au fil des semaines."),
+        ],
+    },
 ]
 
 # 3 exercices montrés sur chaque fiche matériel (nom, muscles, comment faire)
