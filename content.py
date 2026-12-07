@@ -694,6 +694,59 @@ GUIDES = [
             ("Quel élastique choisir pour les tractions assistées ?", "Une grande bande en boucle, assez longue pour passer autour de la barre et sous le pied ou le genou. Un lot de plusieurs résistances permet de réduire l'aide au fil des semaines."),
         ],
     },
+    {
+        "slug": "corde-a-sauter-debutant",
+        "short": "Corde à sauter pour débutant",
+        "kicker": "S'entraîner",
+        "title": "Corde à sauter pour débutant : bien démarrer à la maison",
+        "seo_title": "Corde à sauter débutant : le guide simple",
+        "desc": "Choisir sa corde, la régler, apprendre le bon geste et suivre une première séance courte à la maison, même dans un petit espace.",
+        "date": "2026-12-07", "minutes": 5,
+        "toc": ["Pourquoi la corde à sauter", "Choisir et régler sa corde", "Le bon geste", "La séance type", "Les erreurs à éviter"],
+        "links": {"corde": "corde à sauter roulements", "sansfil": "dp:B09D3DGS4T", "tapis": "tapis de sol fitness épais 15 mm"},
+        "body": """
+<p>La corde à sauter tient dans un tiroir, ne coûte pas cher et fait travailler le cardio en quelques minutes. Pour un débutant, c'est un bon moyen de bouger chez soi, sur 2 m². Au début, on se prend souvent les pieds dedans : c'est normal, ça vient vite avec un peu de pratique.</p>
+<h2>Pourquoi la corde à sauter</h2>
+<p>Sauter à la corde fait monter le rythme cardiaque, travaille les mollets et améliore la coordination entre les bras et les jambes. Une séance peut être très courte, ce qui la rend facile à caser dans une journée chargée. Il faut seulement un peu de place autour de toi et un plafond assez haut.</p>
+<h2>Choisir et régler sa corde</h2>
+<p>Pour débuter, une corde simple et réglable suffit. Les modèles à roulements tournent de façon plus fluide. Pour la régler, pose un pied au milieu de la corde et remonte les poignées : elles doivent arriver à peu près sous les aisselles. Trop longue, elle traîne au sol ; trop courte, elle accroche les pieds.</p>
+<div class="buy"><div><strong>Corde à sauter réglable à roulements</strong><span>Simple, légère, à régler à ta taille.</span></div><a class="btn" href="{{corde}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<p>Si ton plafond est bas, environ 2,40 m ou moins, une corde sans fil est une bonne solution : les poignées lestées imitent le mouvement, sans câble qui touche le plafond ou les meubles.</p>
+<div class="buy"><div><strong>Corde sans fil avec compteur</strong><span>Pour sauter même sous un plafond bas.</span></div><a class="btn" href="{{sansfil}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<h2>Le bon geste</h2>
+<ol>
+<li><strong>Les coudes près du corps</strong> : ce sont les poignets qui font tourner la corde, pas les bras entiers.</li>
+<li><strong>Des petits sauts</strong> : décolle juste assez pour laisser passer la corde, pas plus.</li>
+<li><strong>Sur l'avant du pied</strong> : atterris en douceur, genoux légèrement fléchis, jamais sur les talons.</li>
+<li><strong>Le regard devant</strong> : garde le dos droit et regarde loin devant toi, pas tes pieds.</li>
+</ol>
+<p>Pour apprendre, tu peux d'abord faire tourner la corde d'une seule main sur le côté et sauter en rythme, puis passer aux deux mains.</p>
+<h2>La séance type</h2>
+<p>Environ 15 minutes, deux à trois fois par semaine, avec un jour de repos entre deux séances. Commence par 5 minutes d'échauffement : marche sur place, rotations des chevilles et des poignets.</p>
+<div class="tbl"><table>
+<tr><th>Étape</th><th>Durée</th></tr>
+<tr><td>Échauffement</td><td>5 minutes</td></tr>
+<tr><td>Sauts de base</td><td>6 × 20 à 30 secondes, repos 30 à 60 secondes</td></tr>
+<tr><td>Pas de course (alterner les pieds)</td><td>3 × 20 secondes, si tu te sens à l'aise</td></tr>
+<tr><td>Retour au calme</td><td>Marche et étirements doux des mollets</td></tr>
+</table></div>
+<p>Quand ça devient facile, allonge un peu les séries ou raccourcis le repos, une chose à la fois. Écoute tes mollets et tes chevilles : ils ont besoin de temps pour s'habituer.</p>
+<div class="buy"><div><strong>Un tapis de sol épais</strong><span>Amortit les sauts et protège le sol, un plus en appartement.</span></div><a class="btn" href="{{tapis}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Sauter trop haut</strong> : c'est plus fatigant et plus dur pour les articulations.</li>
+<li><strong>Sauter pieds nus ou sur un sol dur</strong> : mets des baskets et saute sur un tapis.</li>
+<li><strong>Vouloir enchaîner trop longtemps</strong> : mieux vaut des séries courtes et régulières.</li>
+<li><strong>Oublier l'espace</strong> : vérifie qu'il n'y a ni lampe, ni meuble, ni objet fragile autour de toi, et pense aux voisins du dessous en choisissant tes horaires.</li>
+</ul>
+<p>Ces conseils sont généraux. En cas de douleur aux chevilles, aux genoux ou au dos, de blessure ou de problème de santé, demande l'avis d'un médecin ou d'un kinésithérapeute avant de commencer.</p>
+""",
+        "faq": [
+            ("Quelle longueur de corde choisir quand on débute ?", "Pose un pied au milieu de la corde : les poignées doivent arriver à peu près sous les aisselles. Une corde réglable permet d'ajuster facilement."),
+            ("Peut-on sauter à la corde en appartement ?", "Oui, avec un plafond assez haut, un tapis épais et des chaussures de sport. Sous un plafond bas, une corde sans fil est plus pratique."),
+            ("Combien de temps sauter à la corde quand on débute ?", "Commence par des séries courtes, entrecoupées de repos, deux à trois fois par semaine. Allonge les séries petit à petit, à ton rythme."),
+        ],
+    },
 ]
 
 # 3 exercices montrés sur chaque fiche matériel (nom, muscles, comment faire)
