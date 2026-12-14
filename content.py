@@ -747,6 +747,58 @@ GUIDES = [
             ("Combien de temps sauter à la corde quand on débute ?", "Commence par des séries courtes, entrecoupées de repos, deux à trois fois par semaine. Allonge les séries petit à petit, à ton rythme."),
         ],
     },
+    {
+        "slug": "routine-20-minutes-sans-materiel",
+        "short": "Routine 20 minutes sans matériel",
+        "kicker": "S'entraîner",
+        "title": "Routine 20 minutes à la maison sans matériel",
+        "seo_title": "Routine 20 minutes sans matériel : débutant",
+        "desc": "Une séance complète de 20 minutes, sans aucun matériel, pour bouger tout le corps chez toi sur 2 m², même quand tu débutes.",
+        "date": "2026-12-14", "minutes": 5,
+        "toc": ["Pourquoi 20 minutes suffisent pour commencer", "Avant de démarrer", "La routine pas à pas", "Comment progresser", "Les erreurs à éviter"],
+        "links": {"tapis": "tapis de sol fitness épais 15 mm", "elast": "élastiques de résistance musculation lot"},
+        "body": """
+<p>Pas de matériel, pas de salle, peu de temps ? Ce n'est pas une raison pour ne rien faire. Avec 20 minutes et un petit coin de ton salon, tu peux faire travailler tout ton corps. Cette routine est pensée pour les débutants : des exercices simples, à faire à ton rythme, sur 2 m².</p>
+<h2>Pourquoi 20 minutes suffisent pour commencer</h2>
+<p>Quand on débute, le plus important est la régularité. Une séance courte est plus facile à caser dans une journée, et donc plus facile à répéter chaque semaine. Mieux vaut 20 minutes deux ou trois fois par semaine qu'une longue séance de temps en temps. Ton poids de corps suffit largement pour démarrer.</p>
+<h2>Avant de démarrer</h2>
+<p>Dégage un espace de la taille d'un tapis, sans meuble ni objet fragile autour. Mets des baskets ou reste pieds nus sur un sol qui ne glisse pas. Garde une bouteille d'eau à portée de main. Un tapis de sol n'est pas obligatoire, mais il rend les exercices au sol plus confortables pour les genoux et le dos.</p>
+<div class="buy"><div><strong>Un tapis de sol épais</strong><span>Plus confortable au sol, et il se roule dans un coin après la séance.</span></div><a class="btn" href="{{tapis}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<h2>La routine pas à pas</h2>
+<p>La séance se fait en trois temps : échauffement, circuit, retour au calme. Pendant le circuit, enchaîne les 5 exercices avec 30 secondes d'effort et 30 secondes de repos, puis fais une pause d'une minute avant le tour suivant.</p>
+<div class="tbl"><table>
+<tr><th>Étape</th><th>Durée</th></tr>
+<tr><td>Échauffement : marche sur place, rotations des épaules, des hanches et des chevilles</td><td>5 minutes</td></tr>
+<tr><td>Circuit de 5 exercices</td><td>3 tours, environ 12 minutes</td></tr>
+<tr><td>Retour au calme : marche lente et étirements doux</td><td>3 minutes</td></tr>
+</table></div>
+<p>Les 5 exercices du circuit :</p>
+<ol>
+<li><strong>Le squat</strong> : pieds écartés à la largeur des épaules, descends comme pour t'asseoir sur une chaise, puis remonte. Garde le dos droit.</li>
+<li><strong>Les pompes sur les genoux</strong> : mains un peu plus larges que les épaules, descends lentement la poitrine vers le sol. Trop dur ? Fais-les debout, les mains contre un mur.</li>
+<li><strong>Le pont fessier</strong> : allongé sur le dos, genoux pliés, monte le bassin en serrant les fessiers, puis redescends doucement.</li>
+<li><strong>La planche</strong> : en appui sur les avant-bras, le corps bien droit de la tête aux pieds. Tiens ce que tu peux, même quelques secondes.</li>
+<li><strong>Les montées de genoux</strong> : sur place, monte un genou puis l'autre, à ton rythme. Pour rester discret, marche plutôt que de sauter.</li>
+</ol>
+<h2>Comment progresser</h2>
+<p>Quand la routine devient facile, change une seule chose à la fois : ajoute un quatrième tour, passe à 40 secondes d'effort, ou raccourcis un peu le repos. Tu peux aussi rendre les exercices plus difficiles, par exemple des pompes sur les pieds. Plus tard, quelques élastiques permettent de varier sans prendre de place.</p>
+<div class="buy"><div><strong>Lot d'élastiques de résistance</strong><span>Pour aller plus loin, plusieurs niveaux qui tiennent dans un tiroir.</span></div><a class="btn" href="{{elast}}" rel="sponsored nofollow noopener" target="_blank">Voir les prix</a></div>
+<p>Pour une suite plus complète, lis <a href="programme-musculation-maison-debutant.html">notre programme de musculation à la maison pour débutant</a>.</p>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Sauter l'échauffement</strong> : ces 5 minutes préparent les articulations et les muscles.</li>
+<li><strong>Aller trop vite</strong> : un mouvement lent et propre vaut mieux qu'un mouvement rapide et approximatif.</li>
+<li><strong>Bloquer sa respiration</strong> : souffle pendant l'effort, inspire pendant le retour.</li>
+<li><strong>Vouloir tout faire chaque jour</strong> : garde au moins un jour de repos entre deux séances au début.</li>
+</ul>
+<p>Ces conseils sont généraux. En cas de douleur, de blessure ou de problème de santé, demande l'avis d'un médecin ou d'un kinésithérapeute avant de commencer.</p>
+""",
+        "faq": [
+            ("Une routine de 20 minutes sans matériel, c'est suffisant pour débuter ?", "Oui, pour prendre l'habitude de bouger et faire travailler tout le corps. Le plus important au début est d'être régulier, deux à trois fois par semaine."),
+            ("Peut-on faire cette routine tous les jours ?", "Au début, garde un jour de repos entre deux séances pour laisser ton corps récupérer. Les jours de repos, une marche ou des étirements doux suffisent."),
+            ("Faut-il un tapis pour faire du sport sans matériel ?", "Ce n'est pas obligatoire, mais un tapis rend les exercices au sol plus confortables et protège ton sol. Une serviette épaisse peut dépanner au début."),
+        ],
+    },
 ]
 
 # 3 exercices montrés sur chaque fiche matériel (nom, muscles, comment faire)
